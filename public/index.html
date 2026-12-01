@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Резюме Владислава Хомина — студента кібербезпеки, Python та C# розробника">
+    <title>Владислав Хомин — Резюме</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        footer {
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 style="letter-spacing: 2px;">Владислав Хомин</h1>
+    <p>Студент кібербезпеки · Python та C#</p>
+    <button id="theme-toggle" type="button" class="theme-toggle" aria-label="Перемкнути тему">Нічна тема</button>
+    <address class="contacts">
+        <p>Місто: Львів, Україна</p>
+        <p>Телефон: <a href="tel:+380989160355">+380989160355</a></p>
+        <p>Пошта: <a href="mailto:hominvlad@gmail.com">hominvlad@gmail.com</a></p>
+    </address>
+</header>
+
+<main class="layout">
+
+    <section id="about">
+        <h2>Про себе</h2>
+        <p>
+            ТУТ ТОЧНО НЕ БУЛО ЗМІН.
+            Відповідальний і уважний до деталей, легко знаходжу спільну мову з людьми.
+            Студент кібербезпеки, паралельно розвиваю навички програмування та автоматизації.
+            Люблю розбиратися, як усе влаштовано, і доводити справу до кінця.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Освіта</h2>
+
+        <article class="card">
+            <h3>Бакалавр з кібербезпеки</h3>
+            <p>
+                <a href="https://lpnu.ua/" target="_blank" rel="noopener noreferrer">Львівська політехніка</a>
+                <br>
+                <time datetime="2025">2025</time>
+                – дотепер
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Повна загальна середня освіта</h3>
+            <p>
+                Вигодський ліцей
+                <br>
+                <time datetime="2014">2014</time>
+                –
+                <time datetime="2025">2025</time>
+            </p>
+        </article>
+    </section>
+
+    <section id="projects">
+        <h2>Проєкти та досвід</h2>
+
+        <article class="card">
+            <h3>Бекенд та автоматизація</h3>
+            <p>
+                Розробляв і впроваджував скрипти автоматизації, інтеграції з API
+                та рішення для обробки даних на Python і C#.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Усунення несправностей та налагодження</h3>
+            <p>
+                Розвинув аналітичне мислення, самостійно діагностуючи, налагоджуючи
+                та вирішуючи складні технічні проблеми в різних невеликих системах.
+            </p>
+        </article>
+    </section>
+
+    <section id="reviews">
+        <h2>Відгуки колишніх роботодавців</h2>
+        <p id="reviews-status">Завантаження відгуків...</p>
+        <div id="reviews-list"></div>
+    </section>
+
+    <section id="skills">
+        <h2>Навички</h2>
+
+        <h3>Технічні навички</h3>
+        <ul>
+            <li>Linux, VS Code, JetBrains Rider</li>
+            <li>Python, C#</li>
+            <li>Основи кібербезпеки</li>
+        </ul>
+
+        <h3>Загальні навички</h3>
+        <ul>
+            <li>Відповідальність і пунктуальність</li>
+            <li>Стресостійкість, вміння працювати в команді</li>
+            <li>Здатність швидко навчатись</li>
+        </ul>
+    </section>
+
+    <section id="languages">
+        <h2>Мови</h2>
+        <ul>
+            <li>Українська — рідна</li>
+            <li>Англійська — рівень B2</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>Зв'язатися зі мною: <a href="mailto:hominvlad@gmail.com">hominvlad@gmail.com</a></p>
+    <p>Лабораторна робота №4 · Львівська політехніка</p>
+    <details class="sysinfo" open>
+        <summary>Дані з localStorage</summary>
+        <ul id="storage-info"></ul>
+    </details>
+</footer>
+
+<div id="feedback-modal" class="modal" hidden>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <h2 id="modal-title">Зворотний зв'язок</h2>
+        <form id="feedback-form" novalidate>
+            <label for="f-name">Ім'я</label>
+            <input id="f-name" name="name" type="text" maxlength="100" required>
+
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" maxlength="254" required>
+
+            <label for="f-subject">Тема</label>
+            <input id="f-subject" name="subject" type="text" maxlength="150" required>
+
+            <label for="f-rating">Оцінка</label>
+            <select id="f-rating" name="rating" required>
+                <option value="">— оберіть —</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+
+            <label for="f-message">Повідомлення</label>
+            <textarea id="f-message" name="message" rows="4" maxlength="2000" required></textarea>
+
+            <p id="form-status" role="status"></p>
+            <div class="modal-actions">
+                <button type="submit">Надіслати</button>
+                <button type="button" id="modal-close">Закрити</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
